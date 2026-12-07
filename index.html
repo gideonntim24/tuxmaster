@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TuxMaster</title>
+<meta name="claude:search" content="Website for TuxMaster, a gaming streamer, with scrolling TikTok and YouTube video rows, and an Arcade page with playable quiz and streamer games. Two pages: a homepage with about me and featured video slots, and a Linktree-style Links page with Twitch, YouTube, TikTok, Instagram, Discord and donation links. Cyan logo, clean modern look with light and dark themes.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="#home"><img src="assets/logo.png" alt="">TuxMaster</a>
+  <nav><a href="#home" data-nav="home">Home</a><a href="#games" data-nav="games">Mini Games</a><a href="#links" data-nav="links">Links</a></nav>
+</header>
+
+<main>
+<!-- HOME -->
+<div data-page="home">
+  <div class="hero">
+    <div>
+      <h1>Tux<span>Master</span></h1>
+      <p class="lead">Gaming streamer. Clips, streams and chaos, all in one place.</p>
+      <div class="btns">
+        <a class="btn main" href="https://www.twitch.tv/tuxmaster24" target="_blank" rel="noopener">Watch live on Twitch</a>
+        <a class="btn" href="#links">All my links</a>
+      </div>
+    </div>
+    <img src="assets/logo.png" alt="TuxMaster logo">
+  </div>
+  <section class="block">
+    <div class="about">
+      <div class="avatar" role="img" aria-label="Cartoon illustration of Gideon in a red velvet blazer, black shirt, red bow tie and glasses">
+        <svg viewBox="0 0 300 375" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs><linearGradient id="av-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4DFEFF"/><stop offset="1" stop-color="#9BEBFF"/></linearGradient></defs>
+          <rect width="300" height="375" fill="url(#av-bg)"/>
+          <circle cx="60" cy="70" r="28" fill="#fff" opacity=".35"/><circle cx="250" cy="110" r="18" fill="#fff" opacity=".3"/>
+          <g stroke="#141414" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M40 375V305Q40 255 100 240L150 262L200 240Q260 255 260 305V375Z" fill="#9B1B3C"/>
+            <rect x="128" y="196" width="44" height="58" rx="10" fill="#5E3A24"/>
+            <path d="M118 243L150 340L182 243Z" fill="#17181C"/>
+            <path d="M98 243L126 243L150 340L118 305L84 266Z" fill="#1E1E22"/>
+            <path d="M202 243L174 243L150 340L182 305L216 266Z" fill="#1E1E22"/>
+            <ellipse cx="98" cy="160" rx="9" ry="14" fill="#6A4129"/><ellipse cx="202" cy="160" rx="9" ry="14" fill="#6A4129"/>
+            <ellipse cx="150" cy="150" rx="53" ry="63" fill="#7A4B2E"/>
+            <path d="M150 254L122 238V268Z" fill="#D41F3F"/><path d="M150 254L178 238V268Z" fill="#D41F3F"/><rect x="143" y="244" width="14" height="18" rx="4" fill="#A3132F"/>
+          </g>
+          <g fill="#0E0E10" stroke="#141414" stroke-width="3">
+            <path d="M96 152C90 100 116 76 150 76C184 76 210 100 204 152C202 128 190 112 150 110C110 112 98 128 96 152Z"/>
+            <circle cx="112" cy="94" r="14"/><circle cx="132" cy="82" r="15"/><circle cx="156" cy="77" r="15"/><circle cx="180" cy="83" r="15"/><circle cx="197" cy="97" r="14"/><circle cx="103" cy="114" r="12"/><circle cx="205" cy="116" r="12"/>
+          </g>
+          <g fill="none" stroke="#141414" stroke-linecap="round">
+            <path d="M113 135Q129 128 145 135M155 135Q171 128 187 135" stroke-width="4.5"/>
+            <rect x="111" y="141" width="36" height="28" rx="10" stroke-width="3.5" fill="#fff" fill-opacity=".18"/>
+            <rect x="153" y="141" width="36" height="28" rx="10" stroke-width="3.5" fill="#fff" fill-opacity=".18"/>
+            <path d="M147 153H153" stroke-width="3.5"/>
+            <path d="M150 162Q145 177 153 179" stroke="#4F2C18" stroke-width="3"/>
+            <path d="M137 192Q150 197 163 192" stroke="#2E160B" stroke-width="4"/>
+          </g>
+          <circle cx="129" cy="155" r="4" fill="#111"/><circle cx="171" cy="155" r="4" fill="#111"/>
+          <circle cx="130.5" cy="153.5" r="1.3" fill="#fff"/><circle cx="172.5" cy="153.5" r="1.3" fill="#fff"/>
+        </svg>
+      </div>
+      <div>
+        <h2>About me</h2>
+        <p>I'm Gideon, the person behind TuxMaster. I stream and make gaming videos for people who want good gameplay without the filler.</p>
+        <p>To be updated.</p>
+      </div>
+    </div>
+  </section>
+  <section class="block">
+    <div class="supporter">
+      <div class="crown"><svg viewBox="0 0 24 24"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg></div>
+      <div>
+        <h2>Top supporter</h2>
+        <p class="sub">The biggest Ko-fi donator so far. Thank you.</p>
+        <div class="sup-name" id="supName"></div>
+        <div class="sup-amt" id="supAmt"></div>
+      </div>
+      <a class="btn main" href="https://ko-fi.com/gideonntim" target="_blank" rel="noopener">Support on Ko-fi</a>
+    </div>
+  </section>
+  <section class="block">
+    <h2>Latest videos</h2>
+    <p class="sub">Tap any video to watch it.</p>
+    <div class="rowhead"><h3>TikTok</h3><a href="https://www.tiktok.com/@gideonntim24" target="_blank" rel="noopener">Follow</a></div>
+    <div class="marquee tt"><div class="track" id="tt"></div></div>
+    <div class="rowhead"><h3>YouTube</h3><a href="https://www.youtube.com/@TuxMaster_" target="_blank" rel="noopener">Subscribe</a></div>
+    <div class="marquee"><div class="track" id="yt"></div></div>
+  </section>
+</div>
+
+<!-- GAMES -->
+<div data-page="games">
+  <div class="arc-head">
+    <h1>TuxMaster Arcade</h1>
+    <p class="lead">Think you know gaming? Prove it.</p>
+  </div>
+  <div class="tiles">
+    <div class="tile"><b id="st-played">0</b><span>Games played</span></div>
+    <div class="tile"><b id="st-best">0</b><span>Highest score</span></div>
+    <div class="tile"><b id="st-streak">0</b><span>Current streak</span></div>
+    <div class="tile"><b id="st-fav">None yet</b><span>Favourite game</span></div>
+  </div>
+  <div id="arcade">
+    <input id="gsearch" class="gsearch" type="search" placeholder="Search games" aria-label="Search games">
+    <div class="gcard feat" data-find="guess the streamer higher or lower streamer">
+      <div class="gicon">🎯</div>
+      <div>
+        <h2>Guess the Streamer</h2>
+        <p>Work out the mystery streamer from clues, or call whether the next one has more followers. Real stats, with a last-updated date.</p>
+        <div class="meta"><span class="chip">Easy to Hard</span><span class="best">Best: <b data-best="gts">0</b> / <b data-best="hol">0</b></span></div>
+        <div class="btns"><button class="btn main" data-start="gts">Guess the streamer</button><button class="btn" data-start="hol">Higher or lower</button></div>
+      </div>
+    </div>
+    <div class="ggrid">
+      <div class="gcard" data-find="gaming trivia quiz"><div class="gicon">🧠</div><h3>Gaming Trivia</h3><p>15 questions on GTA, Minecraft, Fortnite and more.</p><div class="meta"><span class="chip">Medium</span><span class="best">Best: <b data-best="trivia">0</b></span></div><button class="btn main" data-start="trivia">Play</button></div>
+      <div class="gcard" data-find="true or false"><div class="gicon">✅</div><h3>True or False</h3><p>Is the gaming fact real or fake?</p><div class="meta"><span class="chip">Easy to Hard</span><span class="best">Best: <b data-best="tf">0</b></span></div><button class="btn main" data-start="tf">Play</button></div>
+      <div class="gcard" data-find="name that game clues"><div class="gicon">🕵️</div><h3>Name That Game</h3><p>Three clues. The fewer you need, the more you score.</p><div class="meta"><span class="chip">Medium</span><span class="best">Best: <b data-best="clues">0</b></span></div><button class="btn main" data-start="clues">Play</button></div>
+    </div>
+    <p class="fine" id="gnone" hidden>No games match that search.</p>
+    <p class="fine">Scores are saved in this browser only. Streamer stats are Twitch followers from public rankings (Kai Cenat, Ibai, AuronPlay, xQc: June 2026; Pokimane: November 2026). Anything not sourced shows Unknown.</p>
+  </div>
+  <div id="stage" hidden></div>
+</div>
+
+<!-- LINKS -->
+<div data-page="links">
+  <div class="card">
+    <div class="who">
+      <img src="assets/logo.png" alt="TuxMaster logo">
+      <h1>TuxMaster</h1>
+      <p>Gaming streamer. Just do what I got to do.</p>
+    </div>
+    <div class="icons">
+      <a href="https://www.tiktok.com/@gideonntim24" target="_blank" rel="noopener" aria-label="TikTok"><svg class="i" viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2 4.1 5 4.3"/></svg></a>
+      <a href="https://www.youtube.com/@TuxMaster_" target="_blank" rel="noopener" aria-label="YouTube"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M10.5 9.5v5l4.2-2.5z"/></svg></a>
+      <a href="https://www.instagram.com/_tuxmaster" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg></a>
+    </div>
+
+    <div class="group">Gaming stuff<small>TuxMaster</small></div>
+    <div class="rows">
+      <a class="row" href="https://www.twitch.tv/tuxmaster24" target="_blank" rel="noopener"><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M4 3h16v11l-4 4h-4l-3 3v-3H4z"/><path d="M15 7.5v3M11 7.5v3"/></svg></span><span class="txt"><b>Twitch</b><small>tuxmaster24</small></span><span class="chev">›</span></a>
+      <a class="row" href="https://www.youtube.com/@TuxMaster_" target="_blank" rel="noopener"><span class="ico"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M10.5 9.5v5l4.2-2.5z"/></svg></span><span class="txt"><b>YouTube</b><small>@TuxMaster_</small></span><span class="chev">›</span></a>
+      <a class="row" href="https://www.tiktok.com/@gideonntim24" target="_blank" rel="noopener"><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2 4.1 5 4.3"/></svg></span><span class="txt"><b>TikTok</b><small>@gideonntim24</small></span><span class="chev">›</span></a>
+      <a class="row" href="https://www.instagram.com/_tuxmaster" target="_blank" rel="noopener"><span class="ico"><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg></span><span class="txt"><b>Instagram</b><small>@_tuxmaster</small></span><span class="chev">›</span></a>
+      <a class="row" href="https://discord.gg/FuRYDAr54J" target="_blank" rel="noopener"><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-3l-2-2h-4l-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><circle cx="9" cy="12" r="1.2"/><circle cx="15" cy="12" r="1.2"/></svg></span><span class="txt"><b>Discord server</b><small>Free to join</small></span><span class="chev">›</span></a>
+      <a class="row live" href="https://streamlabs.com/tuxmaster242/tip" target="_blank" rel="noopener"><span class="ico"><img src="assets/logo.png" alt=""></span><span class="txt"><b>Donate live</b><small>Shows up on stream</small></span><span class="chev">›</span></a>
+      <div>
+        <a class="row" href="https://ko-fi.com/gideonntim" target="_blank" rel="noopener"><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M4 8h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M16 9h2a2 2 0 0 1 0 5h-2"/></svg></span><span class="txt"><b>Ko-fi</b><small>Generous donators</small></span><span class="chev">›</span></a>
+        <p class="note">I'd be so grateful if you could drop anything. It genuinely means a lot.</p>
+      </div>
+    </div>
+
+    <div class="group">Normal stuff<small>Gideon Ntim</small></div>
+    <div class="rows">
+      <a class="row" href="https://www.youtube.com/@gideon_ntim" target="_blank" rel="noopener"><span class="ico"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M10.5 9.5v5l4.2-2.5z"/></svg></span><span class="txt"><b>YouTube</b><small>@gideon_ntim</small></span><span class="chev">›</span></a>
+      <div>
+        <a class="row" href="https://ko-fi.com/gideonntim" target="_blank" rel="noopener"><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M4 8h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M16 9h2a2 2 0 0 1 0 5h-2"/></svg></span><span class="txt"><b>Ko-fi</b><small>Generous donators</small></span><span class="chev">›</span></a>
+        <p class="note">I'd be so grateful if you could drop anything. It genuinely means a lot.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+<footer>© TuxMaster</footer>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
